@@ -1,0 +1,1 @@
+1. Go to http://local.registerguard.com/civic/ and log in with your supplied `Username` and `Password`.
