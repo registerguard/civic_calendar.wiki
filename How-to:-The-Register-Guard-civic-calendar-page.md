@@ -4,4 +4,4 @@
 ###Some things to note:###
 * If you need a `Location` added, email `webeditors@registerguard.com`.
 * If you need to change your password, just click the `Change Password` link in the upper, righthand corner of any page.
-* If you enter a contact phone, email and website, only one will be used in print, in this order: phone, website, email.
+* If you enter contact phone, email and a website, only one will be used in print, in this order: phone, website, email.
